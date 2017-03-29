@@ -2,7 +2,7 @@
 Django handles creation of, maintenance of, saving to, and reading from the database. All we have to do is define models in `models.py` and Django does the rest.
 
 # Setting up the Database
-After you first clone the repo, you'll need to tell Django to set up the database. (It isn't included in the repo due to its size.) In Terminal, run
+After you first clone the repo, you'll need to tell Django to set up the database. (It isn't included in the repo due to its size.) In Terminal in the project root, run
 
     ./setup_db.sh
 
