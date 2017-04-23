@@ -1,6 +1,6 @@
-### Database
+# Database
 
-# Fetching a Store List
+### Fetching a Store List
 To download stores for a given range of ZIP codes, you need to run the following command in Terminal:
 
     python3 update_db --start-zip xxxxx --end-zip xxxxx --workers x
@@ -15,5 +15,5 @@ A new SQLite database file called `grocery_db.sqlite` should now exist in the ro
 
 If something ever happens to your database and you want to start over, all you need to do is delete the `grocery_db.sqlite` and rerun the above command. If you want to backup your database, just make a copy of the `grocery_db.sqlite` file.
 
-# Accessing Store Data
+### Accessing Store Data
 To access store data, you'll need to use the `StoreInfoAccessor` class in `database.py`. The methods that do not begin with an underscore are made for you to use. (Just ignore the methods beginning with underscores -- they're for internal use.)
